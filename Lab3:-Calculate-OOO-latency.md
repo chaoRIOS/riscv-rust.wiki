@@ -19,5 +19,5 @@ So when we consider calculating R for I, we use:
 
 
 
-[f1]: https://chart.apis.google.com/chart?cht=tx&chl=C_i=\max\max(C_{dep}),C_{j-1}%2BL_i
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=C_i=\max(\max(C_{dep}),C_{j-1})%2BL_i
 [f2]: https://chart.apis.google.com/chart?cht=tx&chl=R_i=\max(R_{i-1}%2Bk,C_i)
